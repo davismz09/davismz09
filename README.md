@@ -9,7 +9,6 @@ Hello! I'm José David Mite Zambrano, a passionate software developer with exper
 - 💼 Experienced in system administration and web development.
 - 🌱 Currently learning Software Development.
 - 👯 Looking to collaborate on interesting and challenging projects.
-- 📫 You can reach me at [dav.mite0907@gmail.com](mailto:dav.mite0907@gmail.com).
 - 🔗 Connect with me on [LinkedIn](https://www.linkedin.com/in/davismz09/).
 
 I look forward to connecting with you and contributing together to exciting projects!
